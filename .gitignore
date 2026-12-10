@@ -1,0 +1,17 @@
+# İşletim sistemi geçici dosyaları
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# CAD ve Fusion 360 geçici / yedek dosyaları
+*.bak
+*.lck
+*.tmp
+*.temp
+*~
+*.err
+*.log
+
+# Editör geçici dosyaları
+.vscode/

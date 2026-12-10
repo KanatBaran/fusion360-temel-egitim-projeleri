@@ -1,0 +1,21 @@
+# Markdown dokümanları
+*.md text eol=lf
+
+# Fusion 360 CAD, 3B Baskı, Render, Teknik Resim ve Görsel çıktıları
+*.f3d binary
+*.f3z binary
+*.step binary
+*.stp binary
+*.iges binary
+*.igs binary
+*.sat binary
+*.smt binary
+*.stl binary
+*.3mf binary
+*.obj binary
+*.mtl binary
+*.usdz binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
