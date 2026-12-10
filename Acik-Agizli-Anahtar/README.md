@@ -1,6 +1,6 @@
 # Açık Ağızlı Anahtar
 <p align="center">
-  <img src="./Acik-Agizli-Anahtar.png" alt="Açık Ağızlı Anahtar" width="720">
+  <img src="./Acik-Agizli-Anahtar.png" alt="Açık Ağızlı Anahtar" width="460">
 </p>
 
 <p align="center">

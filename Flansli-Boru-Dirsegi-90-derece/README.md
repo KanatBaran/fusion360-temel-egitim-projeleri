@@ -1,6 +1,6 @@
 # 90° Flanşlı Boru Dirseği
 <p align="center">
-  <img src="./Flansli-Boru-Dirsegi-90-derece.png" alt="90° Flanşlı Boru Dirseği" width="720">
+  <img src="./Flansli-Boru-Dirsegi-90-derece.png" alt="90° Flanşlı Boru Dirseği" width="460">
 </p>
 
 <p align="center">
